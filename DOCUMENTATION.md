@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `decode(input)`
+### `decode(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Decodes an encoded string.
 
 #### Params
@@ -11,7 +12,8 @@ Decodes an encoded string.
 #### Return
 - **String** The decoded string.
 
-### `encode(input)`
+### `encode(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Encodes a string.
 
 #### Params
